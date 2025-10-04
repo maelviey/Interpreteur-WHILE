@@ -1,0 +1,14 @@
+# --- SBT / Scala build ---
+target/
+project/target/
+project/project/
+
+# --- Metals / Bloop (VS Code, Scala IDEs) ---
+.metals/
+.bloop/
+.vscode/
+.idea/
+
+# --- Logs & temporaires ---
+*.log
+*.tmp
